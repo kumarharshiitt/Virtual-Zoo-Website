@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Virtual Zoo – Explore the Animal Kingdom</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Loading Spinner -->
+  <div id="loader" class="loader">
+    <div class="loader-inner">
+      <div class="paw-loader">
+        <i class="fas fa-paw"></i>
+      </div>
+      <p>Loading the Zoo...</p>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <i class="fas fa-paw"></i>
+        <span>Virtual<strong>Zoo</strong></span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="animals.html">Animals</a></li>
+        <li><a href="#categories">Categories</a></li>
+        <li><a href="#quiz">Quiz</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="dark-toggle" id="darkToggle" aria-label="Toggle dark mode">
+          <i class="fas fa-moon"></i>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <span class="hero-badge"><i class="fas fa-leaf"></i> Explore Nature</span>
+      <h1>Welcome to the<br /><span class="highlight">Virtual Zoo</span></h1>
+      <p>Discover the wonders of the animal kingdom. Explore hundreds of species, learn fascinating facts, and connect with wildlife from around the world.</p>
+      <div class="hero-buttons">
+        <a href="animals.html" class="btn btn-primary"><i class="fas fa-binoculars"></i> Explore Animals</a>
+        <a href="#categories" class="btn btn-outline">Browse Categories</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">15+</span><span>Animals</span></div>
+        <div class="stat"><span class="stat-num">4</span><span>Categories</span></div>
+        <div class="stat"><span class="stat-num">100%</span><span>Free</span></div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <a href="#featured"><i class="fas fa-chevron-down"></i></a>
+    </div>
+  </section>
+
+  <!-- Featured Animals -->
+  <section class="section featured-section" id="featured">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Spotlight</span>
+        <h2>Featured Animals</h2>
+        <p>Meet some of our most beloved residents</p>
+      </div>
+      <div class="featured-grid" id="featuredGrid">
+        <!-- Populated by JS -->
+      </div>
+      <div class="section-cta">
+        <a href="animals.html" class="btn btn-primary">View All Animals <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Categories Section -->
+  <section class="section categories-section" id="categories">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Explore</span>
+        <h2>Animal Categories</h2>
+        <p>Browse animals by their classification</p>
+      </div>
+      <div class="categories-grid">
+        <a href="animals.html?category=mammals" class="category-card">
+          <div class="category-icon"><i class="fas fa-horse"></i></div>
+          <h3>Mammals</h3>
+          <p>Warm-blooded vertebrates</p>
+          <span class="category-count" id="count-mammals">0 animals</span>
+        </a>
+        <a href="animals.html?category=birds" class="category-card">
+          <div class="category-icon"><i class="fas fa-dove"></i></div>
+          <h3>Birds</h3>
+          <p>Feathered flyers of the sky</p>
+          <span class="category-count" id="count-birds">0 animals</span>
+        </a>
+        <a href="animals.html?category=reptiles" class="category-card">
+          <div class="category-icon"><i class="fas fa-dragon"></i></div>
+          <h3>Reptiles</h3>
+          <p>Cold-blooded scale bearers</p>
+          <span class="category-count" id="count-reptiles">0 animals</span>
+        </a>
+        <a href="animals.html?category=aquatic" class="category-card">
+          <div class="category-icon"><i class="fas fa-fish"></i></div>
+          <h3>Aquatic</h3>
+          <p>Creatures of the deep</p>
+          <span class="category-count" id="count-aquatic">0 animals</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quiz Section -->
+  <section class="section quiz-section" id="quiz">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Challenge</span>
+        <h2>Guess the Animal</h2>
+        <p>Test your wildlife knowledge</p>
+      </div>
+      <div class="quiz-card" id="quizCard">
+        <div class="quiz-image-wrap">
+          <img id="quizImage" src="" alt="Guess this animal" loading="lazy" />
+          <div class="quiz-blur" id="quizBlur"></div>
+        </div>
+        <div class="quiz-body">
+          <div class="quiz-clues" id="quizClues"></div>
+          <div class="quiz-options" id="quizOptions"></div>
+          <div class="quiz-result" id="quizResult"></div>
+          <div class="quiz-footer">
+            <span class="quiz-score">Score: <strong id="quizScore">0</strong></span>
+            <button class="btn btn-primary" id="nextQuiz">Next Question <i class="fas fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="section about-section" id="about">
+    <div class="container about-grid">
+      <div class="about-image">
+        <img src="https://images.unsplash.com/photo-1474511320723-9a56873867b5?w=600&q=80" alt="Wildlife" loading="lazy" />
+        <div class="about-badge"><i class="fas fa-leaf"></i> Est. 2024</div>
+      </div>
+      <div class="about-content">
+        <span class="section-tag">About Us</span>
+        <h2>Our Mission</h2>
+        <p>Virtual Zoo is a passion project dedicated to wildlife education and conservation awareness. We believe that understanding animals is the first step toward protecting them.</p>
+        <p>Through interactive experiences, detailed profiles, and engaging content, we aim to bring the wonders of the natural world to everyone — no matter where they are.</p>
+        <div class="about-features">
+          <div class="about-feature"><i class="fas fa-check-circle"></i> 15+ Animal Profiles</div>
+          <div class="about-feature"><i class="fas fa-check-circle"></i> Interactive Quizzes</div>
+          <div class="about-feature"><i class="fas fa-check-circle"></i> Conservation Info</div>
+          <div class="about-feature"><i class="fas fa-check-circle"></i> Always Free</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section contact-section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Get in Touch</span>
+        <h2>Contact Us</h2>
+        <p>Have questions or suggestions? We'd love to hear from you.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <div><h4>Location</h4><p>Virtual World, Internet</p></div>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-envelope"></i>
+            <div><h4>Email</h4><p>hello@virtualzoo.com</p></div>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-clock"></i>
+            <div><h4>Hours</h4><p>Open 24/7 Online</p></div>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="contactName">Name</label>
+              <input type="text" id="contactName" placeholder="Your name" required />
+            </div>
+            <div class="form-group">
+              <label for="contactEmail">Email</label>
+              <input type="email" id="contactEmail" placeholder="your@email.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="contactSubject">Subject</label>
+            <input type="text" id="contactSubject" placeholder="What's this about?" required />
+          </div>
+          <div class="form-group">
+            <label for="contactMessage">Message</label>
+            <textarea id="contactMessage" rows="5" placeholder="Tell us more..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+          <div class="form-success" id="formSuccess">
+            <i class="fas fa-check-circle"></i> Message sent! We'll get back to you soon.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo"><i class="fas fa-paw"></i> Virtual<strong>Zoo</strong></a>
+        <p>Bringing the animal kingdom to your screen. Explore, learn, and be amazed.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="animals.html">All Animals</a></li>
+          <li><a href="animals.html?category=mammals">Mammals</a></li>
+          <li><a href="animals.html?category=birds">Birds</a></li>
+          <li><a href="animals.html?category=reptiles">Reptiles</a></li>
+          <li><a href="animals.html?category=aquatic">Aquatic</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Site</h4>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#quiz">Quiz</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 VirtualZoo. Built with <i class="fas fa-heart"></i> for wildlife.</p>
+    </div>
+  </footer>
+
+  <!-- Animal Detail Modal -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal" id="animalModal">
+      <button class="modal-close" id="modalClose" aria-label="Close modal"><i class="fas fa-times"></i></button>
+      <div class="modal-content" id="modalContent"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

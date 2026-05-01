@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Animals Gallery – Virtual Zoo</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Loading Spinner -->
+  <div id="loader" class="loader">
+    <div class="loader-inner">
+      <div class="paw-loader"><i class="fas fa-paw"></i></div>
+      <p>Loading the Zoo...</p>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <i class="fas fa-paw"></i>
+        <span>Virtual<strong>Zoo</strong></span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="animals.html" class="active">Animals</a></li>
+        <li><a href="index.html#categories">Categories</a></li>
+        <li><a href="index.html#quiz">Quiz</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="dark-toggle" id="darkToggle" aria-label="Toggle dark mode">
+          <i class="fas fa-moon"></i>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="page-hero-content">
+      <h1><i class="fas fa-binoculars"></i> Animal Gallery</h1>
+      <p>Discover all the amazing creatures in our virtual zoo</p>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section class="section gallery-section">
+    <div class="container">
+
+      <!-- Search & Filter Bar -->
+      <div class="gallery-controls">
+        <div class="search-box">
+          <i class="fas fa-search"></i>
+          <input type="text" id="searchInput" placeholder="Search animals..." aria-label="Search animals" />
+          <button class="clear-search" id="clearSearch" aria-label="Clear search"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="filter-tabs" id="filterTabs">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="mammals"><i class="fas fa-horse"></i> Mammals</button>
+          <button class="filter-btn" data-filter="birds"><i class="fas fa-dove"></i> Birds</button>
+          <button class="filter-btn" data-filter="reptiles"><i class="fas fa-dragon"></i> Reptiles</button>
+          <button class="filter-btn" data-filter="aquatic"><i class="fas fa-fish"></i> Aquatic</button>
+        </div>
+        <div class="gallery-meta">
+          <span id="resultCount">Loading...</span>
+          <div class="view-toggle">
+            <button class="view-btn active" id="gridView" aria-label="Grid view"><i class="fas fa-th"></i></button>
+            <button class="view-btn" id="listView" aria-label="List view"><i class="fas fa-list"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Animals Grid -->
+      <div class="animals-grid" id="animalsGrid">
+        <!-- Populated by JS -->
+      </div>
+
+      <!-- No Results -->
+      <div class="no-results" id="noResults" style="display:none;">
+        <i class="fas fa-search"></i>
+        <h3>No animals found</h3>
+        <p>Try a different search term or category</p>
+        <button class="btn btn-primary" id="resetFilters">Reset Filters</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo"><i class="fas fa-paw"></i> Virtual<strong>Zoo</strong></a>
+        <p>Bringing the animal kingdom to your screen.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Categories</h4>
+        <ul>
+          <li><a href="animals.html?category=mammals">Mammals</a></li>
+          <li><a href="animals.html?category=birds">Birds</a></li>
+          <li><a href="animals.html?category=reptiles">Reptiles</a></li>
+          <li><a href="animals.html?category=aquatic">Aquatic</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Site</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 VirtualZoo. Built with <i class="fas fa-heart"></i> for wildlife.</p>
+    </div>
+  </footer>
+
+  <!-- Animal Detail Modal -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal" id="animalModal">
+      <button class="modal-close" id="modalClose" aria-label="Close modal"><i class="fas fa-times"></i></button>
+      <div class="modal-content" id="modalContent"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

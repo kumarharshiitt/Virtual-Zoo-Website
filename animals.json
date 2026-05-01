@@ -1,0 +1,317 @@
+[
+  {
+    "id": 1,
+    "name": "African Lion",
+    "category": "mammals",
+    "habitat": "Savanna & Grasslands",
+    "diet": "Carnivore",
+    "lifespan": "10–14 years",
+    "description": "The African lion is the world's most social big cat, living in groups called prides. Known as the 'King of the Jungle', lions are apex predators native to sub-Saharan Africa.",
+    "funFacts": [
+      "A lion's roar can be heard from 8 km away",
+      "Lions sleep up to 20 hours a day",
+      "Female lions do most of the hunting"
+    ],
+    "image": "https://images.unsplash.com/photo-1546182990-dffeafbe841d?w=600&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1546182990-dffeafbe841d?w=600&q=80",
+      "https://images.unsplash.com/photo-1614027164847-1b28cfe1df60?w=600&q=80",
+      "https://images.unsplash.com/photo-1504173010664-32509107de5f?w=600&q=80"
+    ],
+    "featured": true
+  },
+  {
+    "id": 2,
+    "name": "African Elephant",
+    "category": "mammals",
+    "habitat": "Savanna, Forests & Deserts",
+    "diet": "Herbivore",
+    "lifespan": "60–70 years",
+    "description": "The African elephant is the largest land animal on Earth. These intelligent giants are known for their remarkable memory, complex social structures, and deep family bonds.",
+    "funFacts": [
+      "Elephants can recognize themselves in mirrors",
+      "They communicate through infrasound vibrations",
+      "An elephant's trunk has over 40,000 muscles"
+    ],
+    "image": "https://images.unsplash.com/photo-1564760055775-d63b17a55c44?w=600&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1564760055775-d63b17a55c44?w=600&q=80",
+      "https://images.unsplash.com/photo-1557050543-4d5f4e07ef46?w=600&q=80",
+      "https://images.unsplash.com/photo-1581852017103-68ac65514cf7?w=600&q=80"
+    ],
+    "featured": true
+  },
+  {
+    "id": 3,
+    "name": "Bengal Tiger",
+    "category": "mammals",
+    "habitat": "Tropical Forests & Mangroves",
+    "diet": "Carnivore",
+    "lifespan": "8–10 years",
+    "description": "The Bengal tiger is the most numerous tiger subspecies. A solitary and territorial predator, it is an excellent swimmer and can leap up to 10 meters in a single bound.",
+    "funFacts": [
+      "No two tigers have the same stripe pattern",
+      "Tigers can swim up to 6 km",
+      "They can eat up to 40 kg of meat in one meal"
+    ],
+    "image": "https://images.unsplash.com/photo-1561731216-c3a4d99437d5?w=600&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1561731216-c3a4d99437d5?w=600&q=80",
+      "https://images.unsplash.com/photo-1477764250597-dffe9f601ae8?w=600&q=80",
+      "https://images.unsplash.com/photo-1602491453631-e2a5ad90a131?w=600&q=80"
+    ],
+    "featured": true
+  },
+  {
+    "id": 4,
+    "name": "Bald Eagle",
+    "category": "birds",
+    "habitat": "Forests near large bodies of water",
+    "diet": "Carnivore (Fish, small mammals)",
+    "lifespan": "20–30 years",
+    "description": "The bald eagle is the national bird of the United States. A powerful raptor, it is known for its striking white head and tail feathers contrasting with a dark brown body.",
+    "funFacts": [
+      "Bald eagles can dive at 160 km/h",
+      "Their nests can weigh over 1 ton",
+      "They mate for life"
+    ],
+    "image": "https://images.unsplash.com/photo-1611689342806-0863700ce1e4?w=600&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1611689342806-0863700ce1e4?w=600&q=80",
+      "https://images.unsplash.com/photo-1444464666168-49d633b86797?w=600&q=80",
+      "https://images.unsplash.com/photo-1559715541-5daf8a0296d0?w=600&q=80"
+    ],
+    "featured": false
+  },
+  {
+    "id": 5,
+    "name": "Flamingo",
+    "category": "birds",
+    "habitat": "Saltwater lakes & Lagoons",
+    "diet": "Omnivore (Algae, shrimp)",
+    "lifespan": "20–30 years",
+    "description": "Flamingos are famous for their pink plumage and long legs. They get their color from carotenoid pigments in their food. They are highly social birds that live in large colonies.",
+    "funFacts": [
+      "Flamingos are pink because of their diet",
+      "They can fly up to 600 km in one night",
+      "Baby flamingos are born grey or white"
+    ],
+    "image": "https://images.unsplash.com/photo-1497206365907-f5e630693df0?w=600&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1497206365907-f5e630693df0?w=600&q=80",
+      "https://images.unsplash.com/photo-1516467508483-a7212febe31a?w=600&q=80",
+      "https://images.unsplash.com/photo-1570481662006-a3a1374699e8?w=600&q=80"
+    ],
+    "featured": false
+  },
+  {
+    "id": 6,
+    "name": "Macaw",
+    "category": "birds",
+    "habitat": "Tropical Rainforests",
+    "diet": "Herbivore (Seeds, fruits, nuts)",
+    "lifespan": "30–50 years",
+    "description": "Macaws are the largest parrots in the world, known for their vibrant plumage and intelligence. They are highly social birds that form strong pair bonds and can mimic human speech.",
+    "funFacts": [
+      "Macaws can live up to 80 years in captivity",
+      "They use their beaks like a third foot",
+      "A group of macaws is called a 'flock' or 'pandemonium'"
+    ],
+    "image": "https://images.unsplash.com/photo-1552728089-57bdde30beb3?w=600&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1552728089-57bdde30beb3?w=600&q=80",
+      "https://images.unsplash.com/photo-1544923246-77307dd654cb?w=600&q=80",
+      "https://images.unsplash.com/photo-1508253730651-e5ace80a7025?w=600&q=80"
+    ],
+    "featured": false
+  },
+  {
+    "id": 7,
+    "name": "Komodo Dragon",
+    "category": "reptiles",
+    "habitat": "Tropical Forests & Savannas",
+    "diet": "Carnivore",
+    "lifespan": "30 years",
+    "description": "The Komodo dragon is the world's largest living lizard, found only on a few Indonesian islands. It is a powerful predator with a venomous bite that can take down prey much larger than itself.",
+    "funFacts": [
+      "Komodo dragons can smell prey from 9 km away",
+      "They can run up to 20 km/h",
+      "Females can reproduce without a male (parthenogenesis)"
+    ],
+    "image": "https://images.unsplash.com/photo-1577493340887-b7bfff550145?w=600&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1577493340887-b7bfff550145?w=600&q=80",
+      "https://images.unsplash.com/photo-1518020382113-a7e8fc38eac9?w=600&q=80",
+      "https://images.unsplash.com/photo-1504450874802-0ba2bcd9b5ae?w=600&q=80"
+    ],
+    "featured": false
+  },
+  {
+    "id": 8,
+    "name": "Green Sea Turtle",
+    "category": "reptiles",
+    "habitat": "Tropical & Subtropical Oceans",
+    "diet": "Herbivore (Seagrass, algae)",
+    "lifespan": "80+ years",
+    "description": "The green sea turtle is one of the largest sea turtles and is named for the greenish color of its fat. They are known for their incredible long-distance migrations between feeding and nesting grounds.",
+    "funFacts": [
+      "They can hold their breath for up to 7 hours",
+      "Females return to the beach where they were born to lay eggs",
+      "Temperature determines the sex of hatchlings"
+    ],
+    "image": "https://images.unsplash.com/photo-1437622368342-7a3d73a34c8f?w=600&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1437622368342-7a3d73a34c8f?w=600&q=80",
+      "https://images.unsplash.com/photo-1591025207163-942350e47db2?w=600&q=80",
+      "https://images.unsplash.com/photo-1544552866-d3ed42536cfd?w=600&q=80"
+    ],
+    "featured": true
+  },
+  {
+    "id": 9,
+    "name": "Great White Shark",
+    "category": "aquatic",
+    "habitat": "Coastal & Offshore Waters",
+    "diet": "Carnivore",
+    "lifespan": "70+ years",
+    "description": "The great white shark is the ocean's apex predator. Despite their fearsome reputation, attacks on humans are rare. They play a crucial role in maintaining healthy marine ecosystems.",
+    "funFacts": [
+      "Great whites can detect one drop of blood in 100 liters of water",
+      "They can breach completely out of the water",
+      "Their teeth are replaced throughout their lifetime"
+    ],
+    "image": "https://images.unsplash.com/photo-1560275619-4cc5fa59d3ae?w=600&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1560275619-4cc5fa59d3ae?w=600&q=80",
+      "https://images.unsplash.com/photo-1544552866-d3ed42536cfd?w=600&q=80",
+      "https://images.unsplash.com/photo-1583212292454-1fe6229603b7?w=600&q=80"
+    ],
+    "featured": false
+  },
+  {
+    "id": 10,
+    "name": "Bottlenose Dolphin",
+    "category": "aquatic",
+    "habitat": "Warm & Temperate Seas",
+    "diet": "Carnivore (Fish, squid)",
+    "lifespan": "40–60 years",
+    "description": "Bottlenose dolphins are among the most intelligent animals on Earth. They live in social groups called pods and are known for their playful behavior, complex communication, and problem-solving abilities.",
+    "funFacts": [
+      "Dolphins sleep with one eye open",
+      "They have unique signature whistles like names",
+      "Dolphins can recognize themselves in mirrors"
+    ],
+    "image": "https://images.unsplash.com/photo-1607153333879-c174d265f1d2?w=600&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1607153333879-c174d265f1d2?w=600&q=80",
+      "https://images.unsplash.com/photo-1568430462989-44163eb1752f?w=600&q=80",
+      "https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=600&q=80"
+    ],
+    "featured": true
+  },
+  {
+    "id": 11,
+    "name": "Clownfish",
+    "category": "aquatic",
+    "habitat": "Coral Reefs (Indo-Pacific)",
+    "diet": "Omnivore (Algae, plankton)",
+    "lifespan": "6–10 years",
+    "description": "Clownfish are small, brightly colored fish famous for their symbiotic relationship with sea anemones. They are immune to the anemone's sting and use it for protection from predators.",
+    "funFacts": [
+      "All clownfish are born male",
+      "They can change sex when needed",
+      "They never venture far from their host anemone"
+    ],
+    "image": "https://images.unsplash.com/photo-1535591273668-578e31182c4f?w=600&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1535591273668-578e31182c4f?w=600&q=80",
+      "https://images.unsplash.com/photo-1544552866-d3ed42536cfd?w=600&q=80",
+      "https://images.unsplash.com/photo-1583212292454-1fe6229603b7?w=600&q=80"
+    ],
+    "featured": false
+  },
+  {
+    "id": 12,
+    "name": "Giant Panda",
+    "category": "mammals",
+    "habitat": "Temperate Broadleaf Forests",
+    "diet": "Herbivore (Bamboo)",
+    "lifespan": "20 years",
+    "description": "The giant panda is one of the world's most beloved and endangered animals. Native to central China, they spend up to 16 hours a day eating bamboo to sustain their large bodies.",
+    "funFacts": [
+      "Pandas eat 12–38 kg of bamboo daily",
+      "A newborn panda is 1/900th the size of its mother",
+      "They have a 'pseudo-thumb' for gripping bamboo"
+    ],
+    "image": "https://images.unsplash.com/photo-1564349683136-77e08dba1ef7?w=600&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1564349683136-77e08dba1ef7?w=600&q=80",
+      "https://images.unsplash.com/photo-1531386151447-fd76ad50012f?w=600&q=80",
+      "https://images.unsplash.com/photo-1517849845537-4d257902454a?w=600&q=80"
+    ],
+    "featured": true
+  },
+  {
+    "id": 13,
+    "name": "Giraffe",
+    "category": "mammals",
+    "habitat": "Savannas & Woodlands",
+    "diet": "Herbivore (Leaves, flowers)",
+    "lifespan": "25 years",
+    "description": "The giraffe is the tallest living terrestrial animal on Earth. Their long necks allow them to reach leaves high in acacia trees that other animals cannot access, giving them a unique ecological niche.",
+    "funFacts": [
+      "Giraffes only sleep 30 minutes a day",
+      "Their tongue is 45–50 cm long and dark blue",
+      "No two giraffes have the same pattern"
+    ],
+    "image": "https://images.unsplash.com/photo-1547721064-da6cfb341d50?w=600&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1547721064-da6cfb341d50?w=600&q=80",
+      "https://images.unsplash.com/photo-1518020382113-a7e8fc38eac9?w=600&q=80",
+      "https://images.unsplash.com/photo-1504450874802-0ba2bcd9b5ae?w=600&q=80"
+    ],
+    "featured": false
+  },
+  {
+    "id": 14,
+    "name": "Chameleon",
+    "category": "reptiles",
+    "habitat": "Rainforests & Deserts",
+    "diet": "Carnivore (Insects)",
+    "lifespan": "5–10 years",
+    "description": "Chameleons are famous for their ability to change color, which they use for communication and temperature regulation rather than camouflage. Their eyes can move independently of each other.",
+    "funFacts": [
+      "Their tongue can be twice the length of their body",
+      "Color change is mainly for communication, not camouflage",
+      "Each eye can look in a different direction simultaneously"
+    ],
+    "image": "https://images.unsplash.com/photo-1504450874802-0ba2bcd9b5ae?w=600&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1504450874802-0ba2bcd9b5ae?w=600&q=80",
+      "https://images.unsplash.com/photo-1518020382113-a7e8fc38eac9?w=600&q=80",
+      "https://images.unsplash.com/photo-1577493340887-b7bfff550145?w=600&q=80"
+    ],
+    "featured": false
+  },
+  {
+    "id": 15,
+    "name": "Penguin",
+    "category": "birds",
+    "habitat": "Antarctic & Sub-Antarctic",
+    "diet": "Carnivore (Fish, squid, krill)",
+    "lifespan": "15–20 years",
+    "description": "Penguins are flightless birds perfectly adapted for life in the water. Their wings have evolved into flippers, making them exceptional swimmers. They are highly social and form large breeding colonies.",
+    "funFacts": [
+      "Penguins can swim up to 36 km/h",
+      "They propose with pebbles",
+      "Emperor penguins can dive to 550 meters"
+    ],
+    "image": "https://images.unsplash.com/photo-1551986782-d0169b3f8fa7?w=600&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1551986782-d0169b3f8fa7?w=600&q=80",
+      "https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?w=600&q=80",
+      "https://images.unsplash.com/photo-1598439210625-5067c578f3f6?w=600&q=80"
+    ],
+    "featured": false
+  }
+]
